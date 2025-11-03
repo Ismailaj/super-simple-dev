@@ -3,8 +3,6 @@ import ChatInput from "./components/ChatInput.jsx";
 import ChatMessages from "./components/ChatMessages.jsx";
 
 const App = () => {
-  
-
   return (
     <div>
       <ChatInput />
